@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environments and Secrets
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Production Build Output
+frontend/build/
+
+# Uploads and temporary directories
+backend/uploads/audios/*
+backend/uploads/videos/*
+backend/uploads/others/*
+!backend/uploads/audios/.gitkeep
+!backend/uploads/videos/.gitkeep
+!backend/uploads/others/.gitkeep
+
+# Mock database JSON files (avoids committing local mock passwords/history)
+backend/data/*.json
+
+# Log Files
+*.log
+backend/backend_start.log
